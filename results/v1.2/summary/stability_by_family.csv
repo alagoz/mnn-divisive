@@ -1,9 +1,0 @@
-kind,mNN-Divisive-E,mNN-Divisive-G
-cdc (held-out),0.43,0.509
-fcps,0.358,0.553
-graves,0.501,0.703
-other,0.376,0.354
-sipu,0.373,0.358
-synthetic,0.447,0.521
-uci,0.516,0.529
-wut,0.422,0.418

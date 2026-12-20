@@ -1,9 +1,0 @@
-method,ARI_size,ARI_diameter,p,p_holm
-Bisecting k-means,0.4988,0.496,0.027,0.1349
-DIANA,0.4725,0.4719,0.0225,0.1349
-Divisive 2-medoids,0.4761,0.4715,0.1481,0.1481
-Divisive GMM,0.5625,0.5517,0.0403,0.1349
-Divisive Ward,0.5184,0.5164,0.0255,0.1349
-PDDP,0.3899,0.3804,0.0031,0.0246
-mNN-Divisive-E,0.5029,0.5007,0.0034,0.0246
-mNN-Divisive-G,0.5853,0.5843,0.023,0.1349
