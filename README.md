@@ -178,13 +178,6 @@ accept any dissimilarity matrix:
 mNN-Divisive-G is significantly better than every method here except DIANA, from which it does
 not differ significantly.
 
-### Result files
-
-| Folder | Content |
-|---|---|
-| [`results/v1.2/raw/`](results/v1.2/raw) | raw output of every experiment (`main`, `noneuclid`, `grid`, `ablation`, `leaf`, `budgets`, `hierarchy`, `stability`, `scalability`) |
-| [`results/v1.2/summary/`](results/v1.2/summary) | tables and tests computed from the raw files by `analysis/analyse.py`, plus `stats.json` |
-| [`results/v1.0/`](results/v1.0) | results of version 1.0 (one seed rule, 12 algorithms) |
 
 ### Reproducing the benchmark
 
