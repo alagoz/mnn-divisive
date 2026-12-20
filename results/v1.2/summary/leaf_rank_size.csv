@@ -1,0 +1,9 @@
+,mean_ARI,median_ARI,avg_rank,best_any,best_unique
+mNN-Divisive-G,0.5853,0.6203,3.3722,31,26
+Divisive Ward,0.5184,0.5026,3.7111,13,12
+Divisive GMM,0.5625,0.5732,3.8389,25,23
+mNN-Divisive-E,0.5029,0.5292,4.0556,13,9
+Bisecting k-means,0.4988,0.4931,4.6556,7,3
+Divisive 2-medoids,0.4761,0.4891,4.9444,8,6
+DIANA,0.4725,0.5001,4.9889,6,4
+PDDP,0.3899,0.3912,6.4333,0,0

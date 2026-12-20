@@ -1,0 +1,161 @@
+{
+ "fried_dev": {
+  "N": 90,
+  "q": 14,
+  "chi2": 261.3842592592597,
+  "p": 2.7529873671238644e-48,
+  "CD": 2.091348105605732
+ },
+ "fried_cdc": {
+  "N": 12,
+  "q": 14,
+  "chi2": 55.740216792210234,
+  "p": 2.9948771871418697e-07,
+  "CD": 5.727392665179779
+ },
+ "ties_best": {
+  "datasets_with_tied_best": 22,
+  "max_tied": 11,
+  "single_best_any": 16,
+  "single_best_unique": 2
+ },
+ "fried_dev_nodup": {
+  "N": 88,
+  "q": 14,
+  "chi2": 253.42526086516028,
+  "p": 1.2439589918642113e-46,
+  "CD": 2.1149799077432196
+ },
+ "family_n": {
+  "wut": 22,
+  "sipu": 20,
+  "uci": 17,
+  "cdc (held-out)": 12,
+  "graves": 10,
+  "fcps": 9,
+  "other": 8,
+  "synthetic": 4
+ },
+ "fried_dev_flat": {
+  "N": 90,
+  "q": 18,
+  "chi2": 338.9374134298648,
+  "p": 9.799161984531185e-62,
+  "CD": 2.7763735997338324
+ },
+ "G_vs_E_dev": {
+  "mean": 0.07806771537345945,
+  "wins": 35,
+  "losses": 19,
+  "p": 0.01133925515042046
+ },
+ "G_minus_E_by_family": {
+  "synthetic": 0.026064503831297353,
+  "uci": 0.004982706926395379,
+  "cdc (held-out)": 0.037145220601335745,
+  "fcps": 0.17739487507843898,
+  "graves": 0.3493608606562564,
+  "other": 0.04140453046853313,
+  "sipu": 0.014371409018394015,
+  "wut": 0.051286520188762695
+ },
+ "fried_ne": {
+  "N": 62,
+  "q": 8,
+  "chi2": 128.07987220447293,
+  "p": 1.5826198862206622e-24,
+  "CD": 1.3334087418490372
+ },
+ "ne_n": {
+  "time series (DTW)": 27,
+  "graphs (hop)": 12,
+  "graphs (jaccard)": 12,
+  "strings (edit)": 11
+ },
+ "fried_nine": {
+  "N": 90,
+  "q": 9,
+  "chi2": 78.61441887007805,
+  "p": 9.287679602728816e-14,
+  "CD": 1.2662761093169994
+ },
+ "lofo": {
+  "selected_by_family": {
+   "fcps": "seeds=geodesic|order=recent|m=10|tau=0.05|q=5|leaf=size",
+   "graves": "seeds=geodesic|order=recent|m=10|tau=0.05|q=5|leaf=size",
+   "other": "seeds=geodesic|order=recent|m=10|tau=0.05|q=5|leaf=size",
+   "sipu": "seeds=geodesic|order=recent|m=p0.01|tau=0.05|q=5|leaf=size",
+   "synthetic": "seeds=geodesic|order=recent|m=10|tau=0.05|q=5|leaf=size",
+   "uci": "seeds=geodesic|order=recent|m=10|tau=0.05|q=5|leaf=size",
+   "wut": "seeds=geodesic|order=recent|m=p0.01|tau=0.05|q=5|leaf=size"
+  },
+  "ARI_lofo": 0.5650491764952186,
+  "ARI_default_E": 0.5079170678563195,
+  "ARI_default_G": 0.5836024643784058,
+  "p_lofo_vs_G": 0.007874665066423576,
+  "selected_on_all_dev": "seeds=geodesic|order=recent|m=10|tau=0.05|q=5|leaf=size",
+  "cdc_selected": 0.7101472748182457,
+  "cdc_default_E": 0.6744485476524096,
+  "cdc_default_G": 0.7101472748182457
+ },
+ "fried_leaf_size": {
+  "N": 90,
+  "q": 8,
+  "chi2": 101.73103080410716,
+  "p": 4.734917401786059e-19,
+  "CD": 1.1067203306067326
+ },
+ "fried_leaf_diameter": {
+  "N": 90,
+  "q": 8,
+  "chi2": 100.64577220592146,
+  "p": 7.935252326009943e-19,
+  "CD": 1.1067203306067326
+ },
+ "fried_h_dev_mean_ARI_2_to_K": {
+  "N": 90,
+  "q": 14,
+  "chi2": 233.1645778039914,
+  "p": 1.9815851516108463e-42,
+  "CD": 2.091348105605732
+ },
+ "fried_h_dev_ARI_at_K_hat": {
+  "N": 90,
+  "q": 14,
+  "chi2": 209.4682490214164,
+  "p": 1.5452651190209072e-37,
+  "CD": 2.091348105605732
+ },
+ "fried_h_cdc_mean_ARI_2_to_K": {
+  "N": 12,
+  "q": 14,
+  "chi2": 49.55400696864114,
+  "p": 3.5551511536337996e-06,
+  "CD": 5.727392665179779
+ },
+ "fried_h_cdc_ARI_at_K_hat": {
+  "N": 12,
+  "q": 14,
+  "chi2": 56.93392425463342,
+  "p": 1.8439863351025453e-07,
+  "CD": 5.727392665179779
+ },
+ "perm_min": {
+  "Average linkage": 0.5278,
+  "DIANA": 1.0,
+  "Divisive 2-medoids": -0.0964,
+  "Genie": 0.8825,
+  "Ward linkage": 0.5506,
+  "mNN-Divisive-E": 0.6431,
+  "mNN-Divisive-G": 0.6431
+ },
+ "scal_slopes": {
+  "Average linkage": 2.2949301083610982,
+  "DIANA": 1.9792999327331604,
+  "Divisive 2-medoids": 1.9010180875580345,
+  "Genie": 1.9097599388276134,
+  "Ward linkage": 2.240897798048938,
+  "mNN-Divisive-E": 2.1644067234534283,
+  "mNN-Divisive-G": 2.1092927085231907
+ }
+}

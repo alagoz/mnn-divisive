@@ -1,0 +1,9 @@
+method,mean_ARI,median_ARI,avg_rank,best_any,best_unique
+mNN-Divisive-G,0.5012,0.5343,3.2742,14,7
+DIANA,0.5359,0.5844,3.5,23,18
+Genie,0.4208,0.3226,3.8387,13,9
+mNN-Divisive-E,0.4775,0.4494,3.9032,8,3
+Divisive 2-medoids,0.3657,0.2142,4.2258,14,12
+Average linkage,0.4044,0.2713,4.4516,8,4
+Complete linkage,0.2288,0.0396,5.5968,5,2
+Single linkage,0.1054,0.0,7.2097,2,0

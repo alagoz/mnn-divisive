@@ -3,8 +3,9 @@ Example run of mNN-Divisive.
 
     python example.py
 
-Shows: (1) clustering a non-convex 2-D dataset, (2) reading several levels of the same
-hierarchy on a real dataset (Wine), (3) using your own dissimilarity matrix.
+Shows: (1) clustering a non-convex 2-D dataset with both seed rules (E: trimmed, G: geodesic),
+(2) reading several levels of the same hierarchy on a real dataset (Wine), (3) using your own
+dissimilarity matrix.
 Saves docs/example.png.
 """
 import time
@@ -13,15 +14,19 @@ from sklearn.datasets import make_moons, load_wine
 from sklearn.metrics import adjusted_rand_score, pairwise_distances
 from sklearn.preprocessing import StandardScaler
 
-from mnn_divisive import MNNDivisive, _HAS_NUMBA
+from mnn_divisive import MNNDivisive, _HAS_NUMBA, __version__
 
-print(f"backend: {'numba' if _HAS_NUMBA else 'numpy'}\n")
+print(f"mnn_divisive {__version__}, backend: {'numba' if _HAS_NUMBA else 'numpy'}\n")
 
 # 1) Two moons: non-convex clusters ------------------------------------------------
 X, y = make_moons(n_samples=600, noise=0.07, random_state=0)
 t = time.perf_counter()
 model = MNNDivisive(n_clusters=2, m=10).fit(X)
-print(f"[moons]  n={len(X)}  ARI={adjusted_rand_score(y, model.labels_):.3f}  "
+print(f"[moons, E]  n={len(X)}  ARI={adjusted_rand_score(y, model.labels_):.3f}  "
+      f"time={1000 * (time.perf_counter() - t):.0f} ms")
+t = time.perf_counter()
+model_g = MNNDivisive(n_clusters=2, m=10, seeds="geodesic").fit(X)
+print(f"[moons, G]  n={len(X)}  ARI={adjusted_rand_score(y, model_g.labels_):.3f}  "
       f"time={1000 * (time.perf_counter() - t):.0f} ms")
 
 # 2) Wine: one fit gives every level of the hierarchy up to K ----------------------

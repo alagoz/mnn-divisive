@@ -1,0 +1,5 @@
+kind,datasets,n_min,n_max,tri_mean,tri_max,distinct_min
+graphs (hop),12,600,601,0.0,0.0,3
+graphs (jaccard),12,600,601,0.0,0.0,152
+strings (edit),11,400,1000,0.0,0.0,27
+time series (DTW),27,56,1000,0.018,0.0992,1540

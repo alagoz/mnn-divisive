@@ -1,0 +1,11 @@
+method,mean_ARI,median_ARI,avg_rank,best_any,best_unique
+Spectral (10-NN graph),0.6939,0.886,2.3145,38,31
+mNN-Divisive-G,0.5012,0.5343,4.4597,8,1
+DIANA,0.5359,0.5844,4.6855,12,7
+Genie,0.4208,0.3226,5.0887,12,8
+mNN-Divisive-E,0.4775,0.4494,5.1532,5,0
+k-medoids,0.3841,0.2509,5.371,5,1
+Divisive 2-medoids,0.3657,0.2142,5.6613,6,3
+Average linkage,0.4044,0.2713,5.8226,6,1
+Complete linkage,0.2288,0.0396,7.371,4,1
+Single linkage,0.1054,0.0,9.0726,2,0

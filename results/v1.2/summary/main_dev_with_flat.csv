@@ -1,0 +1,19 @@
+method,mean_ARI,median_ARI,avg_rank,best_any,best_unique
+Spectral (10-NN graph),0.6903,0.764,5.5778,26,11
+Genie,0.7258,0.7842,5.7722,28,11
+Lumbermark,0.7283,0.8172,6.6,24,9
+Gaussian mixture,0.6135,0.6809,6.8222,22,11
+Ward linkage,0.537,0.5651,8.25,4,1
+k-means,0.5278,0.5508,8.3333,13,6
+mNN-Divisive-G,0.5857,0.6098,8.3944,7,0
+Divisive Ward,0.52,0.5057,8.8944,3,0
+mNN-Divisive-E,0.5076,0.549,9.1111,4,2
+k-medoids,0.5138,0.517,9.1556,5,1
+Divisive GMM,0.564,0.565,9.2111,7,2
+Bisecting k-means,0.4959,0.4907,10.8778,5,1
+Divisive 2-medoids,0.4764,0.5024,11.35,2,1
+Average linkage,0.4426,0.4231,11.35,9,5
+DIANA,0.4716,0.4972,11.6167,3,1
+Complete linkage,0.4304,0.3971,12.4667,4,1
+Single linkage,0.3665,0.1846,13.2722,16,1
+PDDP,0.3898,0.3922,13.9444,0,0
